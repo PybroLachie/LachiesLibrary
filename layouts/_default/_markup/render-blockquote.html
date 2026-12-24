@@ -1,5 +1,13 @@
 {{- if and (eq .Type "alert") (eq .AlertType "gallery") -}}
-<div class="gallery">{{ .Text }}</div>
+  {{- /* Optional size after [!gallery]: "3" = 3 columns, "3x2" = 3 columns by 2 rows */ -}}
+  {{- $title := printf "%s" .AlertTitle | plainify | lower -}}
+  {{- $size := slice -}}
+  {{- if findRE `^\s*[1-9]\d*\s*(x\s*[1-9]\d*)?\s*$` $title -}}
+    {{- $size = findRE `\d+` $title -}}
+  {{- end -}}
+  <div class="gallery"
+    {{- with $size }} style="{{ printf "--cols: %d" (int (index . 0)) | safeCSS }}"{{ end }}
+    {{- if eq (len $size) 2 }} data-limit="{{ mul (int (index $size 0)) (int (index $size 1)) }}"{{ end }}>{{ .Text }}</div>
 {{- else -}}
-<blockquote>{{ .Text }}</blockquote>
+  <blockquote>{{ .Text }}</blockquote>
 {{- end -}}

@@ -15,6 +15,9 @@
   };
   document.querySelectorAll('.gallery').forEach(gallery => {
     const images = [...gallery.querySelectorAll('img')];
+    // With a "3x2" size, extra images leave the grid but stay reachable with the arrows
+    const limit = Number(gallery.dataset.limit) || images.length;
+    images.slice(limit).forEach(img => img.hidden = true);
     images.forEach((img, i) => {
       img.tabIndex = 0;
       const open = () => {
