@@ -103,7 +103,7 @@ Changes made between iteration 7 and 8:
 - Added the [NEEWER Clip On Light](https://www.amazon.com.au/dp/B09NZZVMKD?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_6)
 The mousepad had just gotten too old and hard to clean, the monitor was an unfortunate replacement as the monitor developed dead pixels and banding issues, the clip on light was added to improve webcam visuals during meetings / classes.
 ## Iteration 6
-![[My home PC setup-1.jpg]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-1.jpg)
 This is how my setup ended up after my last desk broke and I needed something to work on while I was looking for a new desk option, a fold out plastic table with a metal frame does not make the best desk- but it honestly was not terrible as an in-between option.(This photo is also very messy as I was about to upgrade to my new desk when I decided I should get a picture)
 Changes made between iteration 6 and 7:
 - Replaced the plastic folding table with the [Oikiture Electric Standing Desk 160cm Wide](https://www.amazon.com.au/Oikiture-Electirc-Standing-Computer-Adjustable/dp/B0CNCDNT9R?th=1)
@@ -123,7 +123,7 @@ Changes made between iteration 4 and 5:
 - Replaced the [Huion Pen Display Kamvas pro 22 (2019)](https://www.huion.com.au/product-page/huion-pen-display-kamvas-pro-22) with my old [Wacom Intuos draw (CTL490)](https://www.youtube.com/watch?v=osCKMNJB6Sk)
 - Moved my [Google Nest Hub (2nd Gen) - Chalk](https://www.officeworks.com.au/shop/officeworks/p/google-nest-hub-2nd-gen-smart-display-chalk-syghhub2w) to the desk for music
 ## Iteration 3
-![[My home PC setup-4.jpg]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-4.jpg)
 Changes made between iteration 3 and 4:
 - Moved the [Huion Pen Display Kamvas pro 22 (2019)](https://www.huion.com.au/product-page/huion-pen-display-kamvas-pro-22) to the side and added a third cheap monitor to keep all 3 on the same eye level (neck saver)
 ## Iteration 2
