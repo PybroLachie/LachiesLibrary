@@ -1,4 +1,8 @@
-<dialog class="lightbox" aria-label="Enlarged image"><img alt=""></dialog>
+<dialog class="lightbox" aria-label="Enlarged image">
+  <img alt="">
+  <button type="button" class="prev" aria-label="Previous image">&#10094;</button>
+  <button type="button" class="next" aria-label="Next image">&#10095;</button>
+</dialog>
 <script>
 (() => {
   const box = document.querySelector('.lightbox');
@@ -13,12 +17,23 @@
     const images = [...gallery.querySelectorAll('img')];
     images.forEach((img, i) => {
       img.tabIndex = 0;
-      const open = () => { set = images; show(i); box.showModal(); };
+      const open = () => {
+        set = images;
+        show(i);
+        box.querySelectorAll('button').forEach(b => b.hidden = set.length < 2);
+        box.showModal();
+      };
       img.addEventListener('click', open);
       img.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
     });
   });
   box.addEventListener('click', () => box.close());
+  [['.prev', -1], ['.next', 1]].forEach(([name, step]) => {
+    box.querySelector(name).addEventListener('click', e => {
+      e.stopPropagation(); // don't let the tap close the image
+      show(index + step);
+    });
+  });
   box.addEventListener('keydown', e => {
     if (e.key === 'ArrowRight') show(index + 1);
     if (e.key === 'ArrowLeft') show(index - 1);
