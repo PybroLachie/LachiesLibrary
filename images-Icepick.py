@@ -6,7 +6,7 @@ from urllib.parse import quote
 
 # Paths (using raw strings to handle Windows backslashes correctly)
 posts_dir = r"C:\Users\lachl\Documents\GitHub\LachiesLibrary\content\posts"
-attachments_dir = r"F:\Dropbox\02_Personal\Notes\ObsidianVaults\LachiesMasterVault\ZZ_Attachments"
+attachments_dir = r"F:\Dropbox\02_Personal\Blog\00_LachiesLibraryObsidianVault\ZZ_Attachments"
 static_images_dir = r"C:\Users\lachl\Documents\GitHub\LachiesLibrary\static\images"
 
 # [[file.ext]] or ![[file.ext|size]], any common image type, any capitalisation

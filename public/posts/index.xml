@@ -14,6 +14,15 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://pybrolachie.github.io/LachiesLibrary/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>A new test post for the new system</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/posts/a-new-test-post-for-the-new-system/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/posts/a-new-test-post-for-the-new-system/</guid>
+      <description>&lt;div class=&#34;gallery&#34; style=&#34;--cols: 2&#34; data-limit=&#34;4&#34;&gt;&lt;p&gt;&lt;img alt=&#34;Image Description&#34; loading=&#34;lazy&#34; src=&#34;https://pybrolachie.github.io/LachiesLibrary/images/Image%20Window%20Test-20261224185639560.png&#34;&gt;
+&lt;img alt=&#34;Image Description&#34; loading=&#34;lazy&#34; src=&#34;https://pybrolachie.github.io/LachiesLibrary/images/Image%20Window%20Test-20261224185650785.png&#34;&gt;
+&lt;img alt=&#34;Image Description&#34; loading=&#34;lazy&#34; src=&#34;https://pybrolachie.github.io/LachiesLibrary/images/Image%20Window%20Test-20261224185703719.png&#34;&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;here is a test with the vault entirely migrated for safety, this feels better&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Image Window Test</title>
       <link>https://pybrolachie.github.io/LachiesLibrary/posts/image-window-test/</link>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
