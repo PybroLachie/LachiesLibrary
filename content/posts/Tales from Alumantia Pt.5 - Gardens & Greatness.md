@@ -2,7 +2,10 @@
 title: Tales from Alumantia Pt.5 - Gardens & Greatness
 date: 2025-07-22
 draft: false
-tags: 
+tags:
+  - BlogTags/TalesFromAlumantia
+  - Gaming
+  - Gaming/Minecraft
 author: Lachie
 ---
 Okay! it has been a bit longer than normal since my last update, I did many things! most of which were quite small! on their own none of them really warranted an update, but after all this time and so many little things I think it is time for for Tales from Alumantia part 5!
