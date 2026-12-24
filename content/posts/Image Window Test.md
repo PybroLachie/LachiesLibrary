@@ -1,0 +1,12 @@
+---
+title: Image Window Test
+date: 2026-12-24
+draft: false
+tags:
+author: Lachie
+---
+> [!gallery]
+> ![Image Description](/LachiesLibrary/images/Image%20Window%20Test-20261224185639560.png)
+> ![Image Description](/LachiesLibrary/images/Image%20Window%20Test-20261224185650785.png)
+> ![Image Description](/LachiesLibrary/images/Image%20Window%20Test-20261224185703719.png)
+
