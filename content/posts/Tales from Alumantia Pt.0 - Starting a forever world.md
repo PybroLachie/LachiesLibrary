@@ -22,4 +22,4 @@ Today (or rather yesterday night) I have found myself deciding to start a new wo
 
 I have decided it might be fun to document my playthrough a little, I don't feel super keen on creating a let's play or anything as it is a lot of additional work for what is just a hobby, but a blog post every now and then just catching up on what I have been doing in the world sounds nice.
 
-You can read the whole Tales from Alumantia series [here](https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/talesfromalumantia/) 
+You can read the whole Tales from Alumantia series [here](https://pybrolachie.github.io/LachiesLibrary/tags/gaming/minecraft/talesfromalumantia/) 

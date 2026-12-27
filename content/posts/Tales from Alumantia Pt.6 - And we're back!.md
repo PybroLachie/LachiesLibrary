@@ -148,4 +148,4 @@ one final noteworthy thing from our catch-up- it would seem that all the village
 ### Wrapping up!
 That about does it for this catch up, it was fun to go through those screenshots and chronical the gap in playthrough history, I'm excited to get back into my world and start taking some new screenshots and adding to the world from where I left off! including adding a new version of the game to the update wall! but for now, that does it for this post, thanks for reading :)
 
-You can read the whole Tales from Alumantia series [here](https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/talesfromalumantia/)
+You can read the whole Tales from Alumantia series [here](https://pybrolachie.github.io/LachiesLibrary/tags/gaming/minecraft/talesfromalumantia/) 

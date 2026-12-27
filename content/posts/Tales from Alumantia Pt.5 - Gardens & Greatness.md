@@ -76,4 +76,4 @@ And **finally**, I updated the world to minecraft version 1.21.8 (I skipped 1.21
 That's it for this post! thankyou for reading, here is a nice shot of how my base is currently looking to end on!
 ![Image Description](/LachiesLibrary/images/Tales%20from%20Alumantia%20Pt.5%20-%20Gardens%20%26%20Greatness-20250722132802750.png.webp)
 
-You can read the whole Tales from Alumantia series [here](https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/talesfromalumantia/)
+You can read the whole Tales from Alumantia series [here](https://pybrolachie.github.io/LachiesLibrary/tags/gaming/minecraft/talesfromalumantia/) 

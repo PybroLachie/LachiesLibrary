@@ -60,4 +60,4 @@ This pretty much brings us to the end of this blog post, the only other thing I 
 ![Image Description](/LachiesLibrary/images/Tales%20from%20Alumantia%20Pt.4%20-%20Barter%20%26%20Buildings-20250702204425348.png.webp)
 I will need to come up with some fun names for my enchanted tools once I start working on a proper set! but until next time, I hope you enjoyed this update on Alumantia, and I'll see you in the next post when I start doing- something (probably farms) thanks for reading!
 
-You can read the whole Tales from Alumantia series [here](https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/talesfromalumantia/)
+You can read the whole Tales from Alumantia series [here](https://pybrolachie.github.io/LachiesLibrary/tags/gaming/minecraft/talesfromalumantia/) 

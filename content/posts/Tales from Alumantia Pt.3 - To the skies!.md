@@ -82,4 +82,4 @@ I was very happy to finally have a happy ghast, and I must say after flying arou
 ![Image Description](/LachiesLibrary/images/Tales%20from%20Alumantia%20Pt.3%20-%20To%20the%20skies%21-20250627235724020.png.webp)
 Other than that, that's about it for this post! I have played a little bit more since the end of this recap, however I feel that content would be better served being rolled into the next blog post. so until next time, thanks for reading, and I'll see you in the next post where I get to work transporting villagers and setting up trading!
 
-You can read the whole Tales from Alumantia series [here](https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/talesfromalumantia/)
+You can read the whole Tales from Alumantia series [here](https://pybrolachie.github.io/LachiesLibrary/tags/gaming/minecraft/talesfromalumantia/) 
