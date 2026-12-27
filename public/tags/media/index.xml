@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Media on Lachies Library</title>
+    <link>https://pybrolachie.github.io/LachiesLibrary/tags/media/</link>
+    <description>Recent content in Media on Lachies Library</description>
+    <image>
+      <title>Lachies Library</title>
+      <url>https://pybrolachie.github.io/LachiesLibrary/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</url>
+      <link>https://pybrolachie.github.io/LachiesLibrary/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E</link>
+    </image>
+    <generator>Hugo -- 0.147.3</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 15 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://pybrolachie.github.io/LachiesLibrary/tags/media/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Music Playlists</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/posts/music-playlists/</link>
+      <pubDate>Mon, 15 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/posts/music-playlists/</guid>
+      <description>&lt;p&gt;Spotify at the time of writing does not let you share an entire folder, just individual playlists, this blog page is my solution to that with links to all the playlists I wanna share. I&amp;rsquo;ll link to each playlist and brief description. for playlists that I want to be under a &amp;ldquo;folder&amp;rdquo; I will simply put them all under a heading together.&lt;/p&gt;
+&lt;h1 id=&#34;lachies-anthem---sorted-by-vibes&#34;&gt;Lachie&amp;rsquo;s Anthem - Sorted by &amp;ldquo;vibes&amp;rdquo;&lt;/h1&gt;
+&lt;h2 id=&#34;lachies-anthem-vol1---im-fine---just-tired&#34;&gt;Lachie&amp;rsquo;s Anthem Vol.1 - I&amp;rsquo;m fine ,  just tired&lt;/h2&gt;
+&lt;p&gt;Description: Slightly higher energy music, good casual gaming vibe
+Link: &lt;a href=&#34;https://open.spotify.com/playlist/1cA2dMKPwsxkm2eU5Kjaxc?si=9e325664e80d4ec3&#34;&gt;https://open.spotify.com/playlist/1cA2dMKPwsxkm2eU5Kjaxc?si=9e325664e80d4ec3&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Video Essays I Enjoyed</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/posts/video-essays-i-enjoyed/</link>
+      <pubDate>Sat, 26 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/posts/video-essays-i-enjoyed/</guid>
+      <description>&lt;p&gt;As the title says, I wanted to share a few of my favourite video essays, I will attempt to loosely sort them into vague categories (gaming, mystery, movies, etc.) I will also &lt;em&gt;try&lt;/em&gt; to give a content warning for any that are a bit dark, but no promises as some of these ones I will list at first are ones I watched a while ago. I will update this list as I consume more content.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

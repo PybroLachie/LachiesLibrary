@@ -30,18 +30,25 @@ def publish(image, raw):
     source = os.path.join(attachments_dir, image)
     # GIFs stay as they are (animation), and so do existing WebP files
     if not raw and image.lower().endswith((".png", ".jpg", ".jpeg")):
+        name = image + ".webp"  # keeps a.png and a.jpg from clashing
+        target = os.path.join(static_images_dir, name)
+        # Skip images already compressed, unless the original has changed since
+        if os.path.exists(target) and os.path.getmtime(target) >= os.path.getmtime(source):
+            replaced.add(image)
+            return name
         with Image.open(source) as original:
             picture = ImageOps.exif_transpose(original)
             if picture.mode not in ("RGB", "RGBA"):
                 picture = picture.convert("RGBA")
             picture.thumbnail((MAX_SIZE, MAX_SIZE))
             buffer = io.BytesIO()
-            picture.save(buffer, "WEBP", quality=QUALITY, method=6)
+            picture.save(buffer, "WEBP", quality=QUALITY, method=4)
         # Only use the WebP if it is actually smaller
         if buffer.tell() < os.path.getsize(source):
-            name = image + ".webp"  # keeps a.png and a.jpg from clashing
-            with open(os.path.join(static_images_dir, name), "wb") as file:
+            # Write to a temporary file first, so an interrupted run leaves no half image
+            with open(target + ".tmp", "wb") as file:
                 file.write(buffer.getvalue())
+            os.replace(target + ".tmp", target)
             replaced.add(image)
             return name
     shutil.copy(source, static_images_dir)
@@ -64,6 +71,7 @@ for filename in os.listdir(posts_dir):
     if not filename.endswith(".md"):
         continue
     filepath = os.path.join(posts_dir, filename)
+    print(f"Processing {filename} ...", flush=True)
     try:
         with open(filepath, "r", encoding="utf-8") as file:
             content = file.read()

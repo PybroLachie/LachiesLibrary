@@ -11,11 +11,11 @@ Disclaimer: This is my personal setup for game development and 3D art, I obtaine
 
 With that out of the way, I am excited to share with you my personal setup for creating art, making games, and of course- a little bit of gaming.
 ## Photos
-![[My home PC setup-20260213195607565.png]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-20260213195607565.png.webp)
 Setup Iteration: 9
-![[My home PC setup-20260213195706320.png]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-20260213195706320.png.webp)
 Standing
-![[My home PC setup-20260213195740102.png]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-20260213195740102.png.webp)
 Cable management (would make an IT professional cry I am sure, but the cables don't drag and won't start a fire which is all that matters to me)
 ## The PC
 
@@ -85,7 +85,7 @@ My setup is always changing to fit my needs and current priorities, below will s
 
 This section will not include upgrades made to the PC over time as I have not kept close track of that, so just be aware that the PC has been worked on over time, and completely swapped between iteration 3 and 4
 ## Iteration 8
-![[My home PC setup-20250318174700217.png]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-20250318174700217.png.webp)
 Changes made between iteration 8 and 9:
 - Removed the [Google Nest Hub (2nd Gen) - Chalk](https://www.officeworks.com.au/shop/officeworks/p/google-nest-hub-2nd-gen-smart-display-chalk-syghhub2w)
 - Replaced the [HyperX Cloud Alpha Headset](https://www.jbhifi.com.au/products/hyperx-cloud-alpha-gaming-headset) With the [Audio-Technica ATH-M50x](https://www.amazon.com.au/dp/B00HVLUR86?ref_=ppx_hzod_title_dt_b_fed_asin_title_0_0&th=1)
@@ -94,7 +94,7 @@ Changes made between iteration 8 and 9:
 - Added the [ORIGBELIE External DVD Drive](https://www.amazon.com.au/dp/B08B1MLYRJ?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1)
 You can tell I was going through a bit on an audio phase with this one, replacements were made to improve quality and comfort (especially on the headphone front), the USB hub and DVD drive were both added for convenience, The google home hub no longer felt like it had a place in my setup and thus I removed it.
 ## Iteration 7
-![[My home PC setup-20260215195541762.png]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-20260215195541762.png.webp)
 Changes made between iteration 7 and 8:
 - Replaced the HyperX extra long mousepad with a generic one from amazon
 - Replaced the [AOC 24G2SP 23.8"](https://www.mwave.com.au/archive/aoc-24g2sp-238-165hz-full-hd-1ms-adaptive-sync-ips-gaming-monitor-ac55854) with the [LG UltraGear 24" FHD 180Hz 1ms Gaming Monitor 24GS60F](https://www.officeworks.com.au/shop/officeworks/p/lg-ultragear-24-fhd-180hz-1ms-gaming-monitor-24gs60f-lg24gs60f?region_id=GTYP2H&cm_mmc=Google%3ASEM%3AAlways_on%3ARP%7CTechnology%7CGaming+Consoles%7CGeneral%7C%7C%7C%7CSH%7CPMAX%7C&s_kwcid=AL%2112073%213%21%21%21%21x%21%21&gad_source=1&gclid=CjwKCAiA6aW6BhBqEiwA6KzDczDMWj_IhXdw3sWPi_o_dOWDC19YyCWBVD-cVN-DdxwBl1rBLzjqIhoCNQsQAvD_BwE&gclsrc=aw.ds&regionIdSet=true#reviews)
@@ -102,13 +102,13 @@ Changes made between iteration 7 and 8:
 - Added the [NEEWER Clip On Light](https://www.amazon.com.au/dp/B09NZZVMKD?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_6)
 The mousepad had just gotten too old and hard to clean, the monitor was an unfortunate replacement as the monitor developed dead pixels and banding issues, the clip on light was added to improve webcam visuals during meetings / classes.
 ## Iteration 6
-![[My home PC setup-1.jpg]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-1.jpg.webp)
 This is how my setup ended up after my last desk broke and I needed something to work on while I was looking for a new desk option, a fold out plastic table with a metal frame does not make the best desk- but it honestly was not terrible as an in-between option.(This photo is also very messy as I was about to upgrade to my new desk when I decided I should get a picture)
 Changes made between iteration 6 and 7:
 - Replaced the plastic folding table with the [Oikiture Electric Standing Desk 160cm Wide](https://www.amazon.com.au/Oikiture-Electirc-Standing-Computer-Adjustable/dp/B0CNCDNT9R?th=1)
 No particular notes on this one, just needed to happen, the standing desk is a life saver, I was worried I would not use it that much when I got it, but when I am working from home I find I use it quite a bit.
 ## Iteration 5
-![[My home PC setup-20260215195906794.png]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-20260215195906794.png.webp)
 Changes made between iteration 5 and 6:
 - replaced the wooden desk with a generic plastic folding table
 - Added Headphone mounts
@@ -116,22 +116,22 @@ Changes made between iteration 5 and 6:
 - Added under desk cable trays
 The desk replacement was was due to my old desk breaking and me not wanting to commit to a new choice until I had done some research, the extra additions were things I was trying out before I got a new desk.
 ## Iteration 4
-![[My home PC setup-20260215200614544.png]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-20260215200614544.png.webp)
 This setup was definitely a vibe, but in practice the drawing tablet was just too far away to be used regularly.
 Changes made between iteration 4 and 5:
 - Replaced the [Huion Pen Display Kamvas pro 22 (2019)](https://www.huion.com.au/product-page/huion-pen-display-kamvas-pro-22) with my old [Wacom Intuos draw (CTL490)](https://www.youtube.com/watch?v=osCKMNJB6Sk)
 - Moved my [Google Nest Hub (2nd Gen) - Chalk](https://www.officeworks.com.au/shop/officeworks/p/google-nest-hub-2nd-gen-smart-display-chalk-syghhub2w) to the desk for music
 ## Iteration 3
-![[My home PC setup-4.jpg]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-4.jpg.webp)
 Changes made between iteration 3 and 4:
 - Moved the [Huion Pen Display Kamvas pro 22 (2019)](https://www.huion.com.au/product-page/huion-pen-display-kamvas-pro-22) to the side and added a third cheap monitor to keep all 3 on the same eye level (neck saver)
 ## Iteration 2
-![[My home PC setup-20260215133724260.png]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-20260215133724260.png.webp)
 Changes made between iteration 2 and 3:
 - Added the [Huion Pen Display Kamvas pro 22 (2019)](https://www.huion.com.au/product-page/huion-pen-display-kamvas-pro-22)
 - Added the [HyperX QuadCast](https://www.mwave.com.au/product/hyperx-quadcast-usb-condenser-microphone-ac50752?gad_source=1&gclid=CjwKCAjwnv-vBhBdEiwABCYQA_lP8jmUpiPjjnI3zUR_RY5t9iN8_v5ZgdJxZMCyilFjqxOfO6FWsRoCwpUQAvD_BwE)
 ## Iteration 1
-![[My home PC setup-20260214150705159.png]]
+![Image Description](/LachiesLibrary/images/My%20home%20PC%20setup-20260214150705159.png.webp)
 Changes made between iteration 1 and 2:
 - Replaced cheap Anko speakers with the Logitech Surround Sound Speakers Z506
 - Replaced turtle beach headset with HyperX cloud alpha headset

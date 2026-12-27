@@ -14,108 +14,66 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://pybrolachie.github.io/LachiesLibrary/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>BlogTags/TalesFromAlumantia</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/talesfromalumantia/</link>
+      <title>Gaming/Minecraft/TalesFromAlumantia</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/tags/gaming/minecraft/talesfromalumantia/</link>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/talesfromalumantia/</guid>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/gaming/minecraft/talesfromalumantia/</guid>
       <description></description>
     </item>
     <item>
-      <title>Gaming</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/gaming/</link>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/gaming/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Gaming/Minecraft</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/gaming/minecraft/</link>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/gaming/minecraft/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Cooking</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/cooking/</link>
+      <title>Cooking/Recipes/Meals</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/tags/cooking/recipes/meals/</link>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/cooking/</guid>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/cooking/recipes/meals/</guid>
       <description></description>
     </item>
     <item>
-      <title>Recipes</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/recipes/</link>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/recipes/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Art</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/art/</link>
+      <title>Technology</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/tags/technology/</link>
       <pubDate>Sun, 15 Feb 2026 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/art/</guid>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/technology/</guid>
       <description></description>
     </item>
     <item>
-      <title>Tech</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/tech/</link>
-      <pubDate>Sun, 15 Feb 2026 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/tech/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>BlogTags/Media</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/media/</link>
+      <title>Media</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/tags/media/</link>
       <pubDate>Mon, 15 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/media/</guid>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/media/</guid>
       <description></description>
     </item>
     <item>
-      <title>BlogTags/Music</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/music/</link>
+      <title>Media/Music</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/tags/media/music/</link>
       <pubDate>Mon, 15 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/music/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>BlogTags/MagicTheGathering</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/magicthegathering/</link>
-      <pubDate>Sun, 30 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/magicthegathering/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>BlogTags/TableTopGaming</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/tabletopgaming/</link>
-      <pubDate>Sun, 30 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/blogtags/tabletopgaming/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>DnD</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/dnd/</link>
-      <pubDate>Sun, 25 May 2025 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/dnd/</guid>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/media/music/</guid>
       <description></description>
     </item>
     <item>
       <title>Craft</title>
       <link>https://pybrolachie.github.io/LachiesLibrary/tags/craft/</link>
-      <pubDate>Tue, 11 Mar 2025 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 30 Nov 2025 00:00:00 +0000</pubDate>
       <guid>https://pybrolachie.github.io/LachiesLibrary/tags/craft/</guid>
       <description></description>
     </item>
     <item>
-      <title>Posts</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/posts/</link>
-      <pubDate>Mon, 10 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/posts/</guid>
+      <title>Gaming/MagicTheGathering</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/tags/gaming/magicthegathering/</link>
+      <pubDate>Sun, 30 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/gaming/magicthegathering/</guid>
       <description></description>
     </item>
     <item>
-      <title>Test</title>
-      <link>https://pybrolachie.github.io/LachiesLibrary/tags/test/</link>
-      <pubDate>Mon, 10 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/test/</guid>
+      <title>Gaming/DnD</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/tags/gaming/dnd/</link>
+      <pubDate>Sun, 25 May 2025 00:00:00 +0000</pubDate>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/gaming/dnd/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cooking/Recipes/Snacks/Savoury</title>
+      <link>https://pybrolachie.github.io/LachiesLibrary/tags/cooking/recipes/snacks/savoury/</link>
+      <pubDate>Sun, 23 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://pybrolachie.github.io/LachiesLibrary/tags/cooking/recipes/snacks/savoury/</guid>
       <description></description>
     </item>
   </channel>
