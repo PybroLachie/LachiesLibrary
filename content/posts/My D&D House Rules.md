@@ -2,7 +2,7 @@
 title: My D&D House Rules
 draft: false
 tags:
-  - DnD
+  - Gaming/DnD
 author: Lachie
 ---
 These are the house rules I use when I run D&D, intended for use with D&D 5e (2014)

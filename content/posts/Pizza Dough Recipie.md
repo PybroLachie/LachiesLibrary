@@ -3,8 +3,7 @@ title: Pizza Dough Recipie
 date: 2025-03-12
 draft: false
 tags:
-  - Cooking
-  - Recipes
+  - Cooking/Recipes/Meals
 author: Lachie
 ---
 ### Info:

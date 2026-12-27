@@ -3,9 +3,7 @@ title: Tales from Alumantia Pt.4 - Barter & Buildings
 date: 2025-07-02
 draft: false
 tags:
-  - BlogTags/TalesFromAlumantia
-  - Gaming
-  - Gaming/Minecraft
+  - Gaming/Minecraft/TalesFromAlumantia
 author: Lachie
 ---
 ### An Airborne Expedition 

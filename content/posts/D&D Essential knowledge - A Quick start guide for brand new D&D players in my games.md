@@ -3,7 +3,7 @@ title: D&D Essential beginners knowledge
 date: 2025-05-25
 draft: false
 tags:
-  - DnD
+  - Gaming/DnD
 author: Lachie
 description: A Quick start guide for brand new D&D players in my campaign
 ---

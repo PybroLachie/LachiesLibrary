@@ -3,9 +3,7 @@ title: Tales from Alumantia Pt.0 - Starting a forever world
 date: 2025-06-18
 draft: false
 tags:
-  - Gaming
-  - Gaming/Minecraft
-  - BlogTags/TalesFromAlumantia
+  - Gaming/Minecraft/TalesFromAlumantia
 author: Lachie
 ---
 This feels like a silly thing to blog, but that has never stopped me before! 

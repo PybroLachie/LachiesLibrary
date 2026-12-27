@@ -3,8 +3,7 @@ title: Cheesymite Scrolls Recipe
 date: 2025-03-23
 draft: false
 tags:
-  - Cooking
-  - Recipes
+  - Cooking/Recipes/Snacks/Savoury
 author: Lachie
 ---
 ### Info:

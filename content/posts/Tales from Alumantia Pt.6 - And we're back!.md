@@ -3,9 +3,7 @@ title: Tales from Alumantia Pt.6 - And we're back!
 date: 2026-12-24
 draft: false
 tags:
-  - BlogTags/TalesFromAlumantia
-  - Gaming
-  - Gaming/Minecraft
+  - Gaming/Minecraft/TalesFromAlumantia
 author: Lachie
 ---
 And suddenly on the 24th of December I realised... I miss my world.

@@ -3,7 +3,7 @@ title: Making paper minis
 date: 2025-03-11
 draft: false
 tags:
-  - DnD
+  - Gaming/DnD
   - Craft
 author: Lachie
 ---

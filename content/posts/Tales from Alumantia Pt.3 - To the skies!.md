@@ -3,9 +3,7 @@ title: Tales from Alumantia Pt.3 - To the skies!
 date: 2025-06-27
 draft: false
 tags:
-  - BlogTags/TalesFromAlumantia
-  - Gaming
-  - Gaming/Minecraft
+  - Gaming/Minecraft/TalesFromAlumantia
 author: Lachie
 ---
 ### Eyes on some new transport

@@ -2,7 +2,8 @@
 title: Video Essays I Enjoyed
 date: 2025-07-26
 draft: false
-tags: []
+tags:
+  - Media
 author: Lachie
 ---
 As the title says, I wanted to share a few of my favourite video essays, I will attempt to loosely sort them into vague categories (gaming, mystery, movies, etc.) I will also *try* to give a content warning for any that are a bit dark, but no promises as some of these ones I will list at first are ones I watched a while ago. I will update this list as I consume more content. 
