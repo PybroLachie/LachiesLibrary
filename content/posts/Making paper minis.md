@@ -8,7 +8,7 @@ tags:
 author: Lachie
 ---
 
-![Image Description](/LachiesLibrary/images/Making%20paper%20minis-20250311113433180.png)
+![Image Description](/LachiesLibrary/images/Making%20paper%20minis-20250311113433180.png.webp)
 
 ## Back Story
 
@@ -18,7 +18,7 @@ I’ve been playing TTRPGs (specifically D&D 5e) for quite a while now, both as 
 The idea to print out my own minis first came from seeing it on a YouTube video by [“power word spill” on YouTube](https://www.youtube.com/watch?v=blBHZuBgcuc) and I started out creating minis exactly as he recommended, sourcing art from the website [printable heroes](https://printableheroes.com/), printing and cutting, and using binder clips as a cheap and effective base. I found a [bulk packet of binder clips on amazon](https://www.amazon.com.au/dp/B074XTRX7G?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) and also found some relatively [cheap card stock](https://www.amazon.com.au/dp/B0DD3FSQL1?ref=ppx_yo2ov_dt_b_fed_asin_title) as I wanted to make sure the minis did not feel flimsy – regular printer paper was not quite going to cut it.
 ## My first test
 
-![Image Description](/LachiesLibrary/images/Making%20paper%20minis-20250311113854024.png)
+![Image Description](/LachiesLibrary/images/Making%20paper%20minis-20250311113854024.png.webp)
 As you can see the results were decent, however the print quality (which I later found out was my printer running low on ink) left something to be desired, but the concept was there.
 
 At this stage I want to point out that I did do one thing differently to the defined method for making these minis, I used my die cutting machine to cut the mini rather than a craft knife, I left this out earlier as I do not want anyone reading to think they need a die cutting machine to create these minis – **a craft knife and a little patience will absolutely do it!** I just already had a machine for other craft projects and wanted to get some extra use out of it. The process of making these on the machine was easy, I just opened the PDF from printable heroes in photoshop (you could do this for free in a program like krita), and isolated the image I wanted to print and cut.
@@ -31,14 +31,14 @@ Be it hand drawn, rendered, or something found on the internet, I needed to find
 
 With the background isolated, it became a simple matter of using photoshop to generate an outline, adding a black semicircle as a guide for the base, then duplicating and flipping everything. I now had a printable mini.
 
-![Image Description](/LachiesLibrary/images/Making%20paper%20minis-20250311114936231.png)
+![Image Description](/LachiesLibrary/images/Making%20paper%20minis-20250311114936231.png.webp)
 ^ My character “Jacklyn” created in [hero forge](https://www.heroforge.com/), screenshotted, background isolated in photoshop, and the final ready for print and cut version.
 
 ## The Dry Erase Minis
 
 This is an idea I was very proud of, I took some generic character art and isolated it's silhouette making it white, I then gave it the same ready to print treatment that I gave all the minis before this, however before folding them I covered them in some [clear adhesive laminate](https://www.amazon.com.au/Avarrix-Australia-Waterproof-Protection-Printable/dp/B09V7QTG5C/ref=asc_df_B09V7QTG5C/?tag=googleshopdsk-22&linkCode=df0&hvadid=712358115002&hvpos=&hvnetw=g&hvrand=10852217627534945635&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9071766&hvtargid=pla-1884494913746&mcid=030a29440d03334d97a80a4bd8384a6e&gad_source=1&th=1), this left me with a handful of minis that the DM can use dry erase markers to quickly label on the fly for unexpected encounters.
 
-![Image Description](/LachiesLibrary/images/Making%20paper%20minis-20250311143735242.png)
+![Image Description](/LachiesLibrary/images/Making%20paper%20minis-20250311143735242.png.webp)
 
 ## Notes & Final Results
 
@@ -51,4 +51,4 @@ my personal advice to anyone wanting to try these out would be to create the fol
 - a handful of blank minis for improvised encounters.
 
 
-![Image Description](/LachiesLibrary/images/Making%20paper%20minis-20250311142902557.png)
+![Image Description](/LachiesLibrary/images/Making%20paper%20minis-20250311142902557.png.webp)
